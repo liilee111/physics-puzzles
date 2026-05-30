@@ -7,7 +7,7 @@ export class Ball {
             scene.scale.width * 0.2,
             scene.scale.height * 0.7,
             25,
-            0xff6600
+            0x00ff00
         );
     }
 
